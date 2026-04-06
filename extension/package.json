@@ -1,0 +1,24 @@
+{
+  "name": "code-challenge-tester",
+  "displayName": "Code Challenge Tester",
+  "description": "Test your HTML, CSS, and JS skills with interactive coding challenges",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./src/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "challengeTester.showPanel",
+        "title": "Show Challenge Tester"
+      }
+    ]
+  },
+  "devDependencies": {
+    "vscode": "^1.85.0"
+  }
+}
